@@ -286,4 +286,4 @@ npm run migrate
 
 ## 🔗 Related Repository
 
-- 🎨 **Frontend:** [user-management-dashboard](https://github.com/YOUR_USERNAME/user-management-dashboard)
+- 🎨 **Frontend:** [user-management-dashboard](https://github.com/joesheran02/user-management-dashboard/tree/master)
